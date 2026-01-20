@@ -1,0 +1,1 @@
+# Text-Extractor_From_image
